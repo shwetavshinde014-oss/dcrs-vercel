@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 id="title"></h2>
+
+<div id="adminSection" style="display:none;">
+  <input id="type" placeholder="Task Type">
+  <input id="location" placeholder="Location">
+  <button onclick="addTask()">Assign Task</button>
+</div>
+
+<h3>Tasks</h3>
+<div id="tasks"></div>
+
+<button onclick="logout()">Logout</button>
+
+<script src="script.js"></script>
+</body>
+</html>
